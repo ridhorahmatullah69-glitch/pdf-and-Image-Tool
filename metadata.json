@@ -1,0 +1,6 @@
+{
+  "name": "Online PDF & Image Toolkit",
+  "description": "A professional, high-performance web toolkit for PDF and image editing. Convert, merge, split, compress, watermark, protect, crop, and resize documents and images instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
